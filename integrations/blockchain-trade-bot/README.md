@@ -1,4 +1,4 @@
-# Blockchain-Trade-Bot v0.1.1
+# Blockchain-Trade-Bot 0.1.1
 
 **Private skills-only ChatGPT plugin** including six-agent, deterministic paper-only reference code. It is not a hosted bot or always-on daemon.
 
@@ -20,6 +20,6 @@ Source review: see `skills/blockchain-trade-bot/references/SOURCE_CROSSWALK.md`.
 
 US equities: the skill defines a fail-closed data contract, but **no verified US equities extended-hours broker or earnings/calendar/news provider** is wired into the runnable collector. Such instruments cannot be cleared for paper entries from incomplete data. Live broker connectivity is deliberately absent.
 
-## v0.1.1 safety patch
+## 0.1.1 safety patch
 
 Public market marks are now timestamp-validated **before** changing the paper positions, trailing stops, or simulated exits. Stale, future, missing, and timezone-naive marks are rejected and chained into the audit trail. No existing files were removed. This patch does not start a host daemon or connect live execution.

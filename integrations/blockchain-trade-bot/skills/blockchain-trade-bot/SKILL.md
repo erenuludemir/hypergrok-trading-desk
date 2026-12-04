@@ -2,7 +2,7 @@
 name: blockchain-trade-bot
 description: "Use when the user requests Blockchain-Trade-Bot, a six-agent stocks/crypto research desk, paper trading, risk scoring, source-based monitoring, overnight watch planning, venue checks or audit of agent handoffs."
 ---
-# Blockchain-Trade-Bot v0.1.1 (research and paper only)
+# Blockchain-Trade-Bot 0.1.1 (research and paper only)
 
 ## Priority and limits
 - User-selected operating profile: `PAPER_ONLY`, initial simulated equity `$50.00`, max **10% current portfolio equity per proposed trade**, initial hard stop **8% below entry for long positions**, and trailing stop **8% beneath the running high only AFTER price first reaches +15% from entry**. The trailing mechanism MUST only tighten a prior stop. Do not assume a stop guarantees a fill; gap/slippage can exceed the planned loss.
@@ -34,5 +34,5 @@ description: "Use when the user requests Blockchain-Trade-Bot, a six-agent stock
 ## Output
 Respond with: operating mode, test/source evidence, six-stage decision chain, kill log reason codes, risk limits, observed unknowns, readiness state and exactly which execution prerequisites remain blocked. Offer a concise explain-back question when studying the roles (e.g. why Risk must precede Executor).
 
-## v0.1.1 mark validation
+## 0.1.1 mark validation
 Never update an open paper position from a public quote until its UTC-aware source timestamp is within the 300-second freshness window (allow 30 seconds future clock skew). Missing/stale timestamps are `UNVERIFIED_POSITION_MARK` and must not trigger simulated trailing or exit actions.

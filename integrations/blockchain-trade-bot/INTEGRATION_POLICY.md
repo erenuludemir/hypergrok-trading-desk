@@ -1,6 +1,6 @@
 # Blockchain-Trade-Bot integration boundary
 
-This additive directory is the standalone source for the user-owned private ChatGPT Blockchain-Trade-Bot v0.1.1 skills-only plugin. It is **not** an extension of HyperGrok's live order connector, and changing these files does **not** install or start a trading process.
+This additive directory is the standalone source for the user-owned private ChatGPT Blockchain-Trade-Bot 0.1.1 skills-only plugin. It is **not** an extension of HyperGrok's live order connector, and changing these files does **not** install or start a trading process.
 
 - The existing HyperGrok 7-role authorization and human-ticket approval remain intact.
 - The independent 6-stage paper sequence is Scout → Filter → Analyst → Risk → Executor → Logger.
